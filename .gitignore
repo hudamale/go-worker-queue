@@ -1,0 +1,23 @@
+# binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# build
+bin/
+dist/
+
+# env
+.env
+
+# logs
+*.log
+
+# vendor
+vendor/
+
+# IDE
+.vscode/
+.idea/
